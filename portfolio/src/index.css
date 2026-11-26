@@ -2074,7 +2074,7 @@ blockquote {
 
 .career-grid {
   display: grid;
-  grid-template-columns: 1.65fr 0.85fr;
+  grid-template-columns: 0.85fr 1.65fr;
   border-top: 1px solid var(--ink);
   border-bottom: 1px solid var(--ink);
 }
@@ -2240,7 +2240,7 @@ blockquote {
   max-width: 34rem;
   margin: -0.1rem 0 0.65rem;
   color: var(--accent);
-  font: 400 0.48rem "DM Mono", monospace;
+  font: 400 0.56rem "DM Mono", monospace;
   line-height: 1.55;
 }
 
@@ -2318,6 +2318,37 @@ blockquote {
   color: #292c2a;
   font-size: 0.72rem;
   line-height: 1.5;
+}
+
+/* CV honors and activities under each school */
+.education-notes {
+  margin: 0.6rem 0 0;
+  padding: 0.6rem 0 0;
+  display: grid;
+  gap: 0.3rem;
+  list-style: none;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.66rem;
+  line-height: 1.45;
+}
+
+.career-skills {
+  padding: 1rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 1.25rem;
+  border-bottom: 1px solid var(--line);
+  color: #292c2a;
+  font-size: 0.74rem;
+  line-height: 1.5;
+}
+
+.career-skills span {
+  font: 500 0.54rem "DM Mono", monospace;
+  text-transform: uppercase;
+  color: var(--accent);
 }
 
 .blog-cta {

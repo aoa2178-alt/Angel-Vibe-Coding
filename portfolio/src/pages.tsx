@@ -39,6 +39,8 @@ const experience = [
     detailPeriod: "2025",
     role: "Senior Consultant",
     context: "Lagos · Multi-sector consulting",
+    progression:
+      "Promoted 3 times, from Associate · Quality Delivery Award, 4 of 150+ practitioners (2023)",
   },
   {
     organization: "KPMG",
@@ -858,6 +860,56 @@ function SitePage({ view, slug }: { view: "home" | "blog" | "essay"; slug?: stri
         </div>
         <div className="experience-content">
           <div className="career-grid">
+            <section
+              className="career-column career-column--education"
+              aria-labelledby="education-heading"
+            >
+              <div className="career-column__heading">
+                <h2 id="education-heading">Education</h2>
+                <span>03 programs</span>
+              </div>
+              <div className="education-tiles">
+                <article className="education-tile education-tile--haas">
+                  <div className="education-tile__meta">
+                    <span>2025 to 2027</span>
+                    <span>Berkeley · California</span>
+                  </div>
+                  <h3>UC Berkeley Haas</h3>
+                  <h4>Master of Business Administration</h4>
+                  <p>Strategy and technology.</p>
+                  <ul className="education-notes">
+                    <li>Second-Year DK Kim Fellowship, 2026 to 2027</li>
+                    <li>Incoming Graduate Student Instructor, Operations, Spring 2027</li>
+                    <li>Berkeley Board Fellow, SHE-CAN Global, 2026 to 2027</li>
+                  </ul>
+                </article>
+
+                <article className="education-tile education-tile--columbia">
+                  <div className="education-tile__meta">
+                    <span>Fall 2026</span>
+                    <span>New York · New York</span>
+                  </div>
+                  <h3>Columbia Business School</h3>
+                  <h4>MBA Exchange Program</h4>
+                  <p>Operations and AI.</p>
+                  <ul className="education-notes">
+                    <li>Volunteer, 23rd Annual Columbia Africa Conference (400+ participants)</li>
+                    <li>Columbia Artificial Intelligence Club · Tech Club</li>
+                  </ul>
+                </article>
+
+                <article className="education-tile education-tile--ibadan">
+                  <div className="education-tile__meta">
+                    <span>December 2016</span>
+                    <span>Ibadan · Nigeria</span>
+                  </div>
+                  <h3>University of Ibadan</h3>
+                  <h4>BSc Mathematics</h4>
+                  <p>Top 5% of the class.</p>
+                </article>
+              </div>
+            </section>
+
             <section className="career-column" aria-labelledby="experience-heading">
               <div className="career-column__heading">
                 <h2 id="experience-heading">Experience</h2>
@@ -880,52 +932,17 @@ function SitePage({ view, slug }: { view: "home" | "blog" | "essay"; slug?: stri
                     </div>
                     <h3>{item.organization}</h3>
                     <h4>{item.role}</h4>
+                    {item.progression && <p className="career-progression">{item.progression}</p>}
                   </article>
                 ))}
               </div>
             </section>
-
-            <section
-              className="career-column career-column--education"
-              aria-labelledby="education-heading"
-            >
-              <div className="career-column__heading">
-                <h2 id="education-heading">Education</h2>
-                <span>03 programs</span>
-              </div>
-              <div className="education-tiles">
-                <article className="education-tile education-tile--haas">
-                  <div className="education-tile__meta">
-                    <span>2025 to 2027</span>
-                    <span>Berkeley · California</span>
-                  </div>
-                  <h3>UC Berkeley Haas</h3>
-                  <h4>Master of Business Administration</h4>
-                  <p>Strategy, energy, and technology.</p>
-                </article>
-
-                <article className="education-tile education-tile--columbia">
-                  <div className="education-tile__meta">
-                    <span>Fall 2026</span>
-                    <span>New York · New York</span>
-                  </div>
-                  <h3>Columbia Business School</h3>
-                  <h4>MBA Exchange Program</h4>
-                  <p>Operations, AI, and technology.</p>
-                </article>
-
-                <article className="education-tile education-tile--ibadan">
-                  <div className="education-tile__meta">
-                    <span>December 2016</span>
-                    <span>Ibadan · Nigeria</span>
-                  </div>
-                  <h3>University of Ibadan</h3>
-                  <h4>BSc Mathematics</h4>
-                  <p>Top 5% of the class.</p>
-                </article>
-              </div>
-            </section>
           </div>
+          <p className="career-skills">
+            <span>Skills & tools</span>
+            Advanced Excel, SQL, Power BI, GitHub · Financial and cost modeling ·
+            Claude Code, Codex, Lovable, Vercel
+          </p>
         </div>
       </section>
 
@@ -1099,6 +1116,18 @@ function SitePage({ view, slug }: { view: "home" | "blog" | "essay"; slug?: stri
           >
             <strong>LinkedIn</strong>
             <span>in/angel-toki-adeoduntan →</span>
+          </a>
+          <a
+            href="https://github.com/aoa2178-alt"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <strong>GitHub</strong>
+            <span>aoa2178-alt →</span>
+          </a>
+          <a href="/Angel-Ade-Oduntan-Resume.pdf" target="_blank" rel="noreferrer">
+            <strong>Resume</strong>
+            <span>PDF →</span>
           </a>
         </div>
       </footer>

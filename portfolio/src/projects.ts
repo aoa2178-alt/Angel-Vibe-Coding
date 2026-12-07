@@ -161,7 +161,7 @@ export const projects: Project[] = [
     pitch: "Where are AI data centers being built, what does the grid look like there, and where should the next one go?",
     why: "Site selection used to start with land and tax breaks; for AI it starts with power. Where AI Lives lets an energy or site-selection team shortlist states in minutes: speed to power is the moat.",
     what: [
-      "Maps 77 US AI data centers by the power they draw, today and as announced through 2028.",
+      "Maps 79 US AI data centers by the power they draw, today and as announced through 2028.",
       "Sets each state's industrial power price against its grid-connection wait.",
       "Scores states with Data Envelopment Analysis: price and wait together, with no hand-picked weights.",
       "Finds today's biggest hubs, Virginia and Ohio, about a third worse than the frontier states.",

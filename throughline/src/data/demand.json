@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-10-07",
+ "retrieved": "2026-12-07",
  "series": {
   "tablet": {
    "id": "MRTSSM443USN",
@@ -8,14 +8,6 @@
    "publisher": "U.S. Census Bureau, Monthly Retail Trade Survey, via FRED",
    "source": "https://fred.stlouisfed.org/series/MRTSSM443USN",
    "points": [
-    {
-     "month": "2016-08",
-     "value": 7740
-    },
-    {
-     "month": "2016-09",
-     "value": 7308
-    },
     {
      "month": "2016-10",
      "value": 6955
@@ -78,415 +70,423 @@
     },
     {
      "month": "2018-01",
-     "value": 7161
+     "value": 7141
     },
     {
      "month": "2018-02",
-     "value": 6848
+     "value": 6819
     },
     {
      "month": "2018-03",
-     "value": 7457
+     "value": 7419
     },
     {
      "month": "2018-04",
-     "value": 6714
+     "value": 6671
     },
     {
      "month": "2018-05",
-     "value": 7269
+     "value": 7219
     },
     {
      "month": "2018-06",
-     "value": 7374
+     "value": 7316
     },
     {
      "month": "2018-07",
-     "value": 7257
+     "value": 7194
     },
     {
      "month": "2018-08",
-     "value": 7737
+     "value": 7663
     },
     {
      "month": "2018-09",
-     "value": 7175
+     "value": 7100
     },
     {
      "month": "2018-10",
-     "value": 7231
+     "value": 7151
     },
     {
      "month": "2018-11",
-     "value": 9462
+     "value": 9350
     },
     {
      "month": "2018-12",
-     "value": 10892
+     "value": 10757
     },
     {
      "month": "2019-01",
-     "value": 7110
+     "value": 7015
     },
     {
      "month": "2019-02",
-     "value": 6518
+     "value": 6428
     },
     {
      "month": "2019-03",
-     "value": 7140
+     "value": 7036
     },
     {
      "month": "2019-04",
-     "value": 6434
+     "value": 6337
     },
     {
      "month": "2019-05",
-     "value": 7058
+     "value": 6946
     },
     {
      "month": "2019-06",
-     "value": 6924
+     "value": 6808
     },
     {
      "month": "2019-07",
-     "value": 7105
+     "value": 6983
     },
     {
      "month": "2019-08",
-     "value": 7433
+     "value": 7297
     },
     {
      "month": "2019-09",
-     "value": 7030
+     "value": 6895
     },
     {
      "month": "2019-10",
-     "value": 6985
+     "value": 6844
     },
     {
      "month": "2019-11",
-     "value": 9097
+     "value": 8905
     },
     {
      "month": "2019-12",
-     "value": 10679
+     "value": 10441
     },
     {
      "month": "2020-01",
-     "value": 6878
+     "value": 6708
     },
     {
      "month": "2020-02",
-     "value": 6472
+     "value": 6306
     },
     {
      "month": "2020-03",
-     "value": 5596
+     "value": 5449
     },
     {
      "month": "2020-04",
-     "value": 2895
+     "value": 2817
     },
     {
      "month": "2020-05",
-     "value": 3772
+     "value": 3668
     },
     {
      "month": "2020-06",
-     "value": 5387
+     "value": 5227
     },
     {
      "month": "2020-07",
-     "value": 6248
+     "value": 6054
     },
     {
      "month": "2020-08",
-     "value": 6524
+     "value": 6316
     },
     {
      "month": "2020-09",
-     "value": 6161
+     "value": 5962
     },
     {
      "month": "2020-10",
-     "value": 6547
+     "value": 6331
     },
     {
      "month": "2020-11",
-     "value": 7918
+     "value": 7646
     },
     {
      "month": "2020-12",
-     "value": 9055
+     "value": 8738
     },
     {
      "month": "2021-01",
-     "value": 6672
+     "value": 6443
     },
     {
      "month": "2021-02",
-     "value": 5976
+     "value": 5771
     },
     {
      "month": "2021-03",
-     "value": 7696
+     "value": 7430
     },
     {
      "month": "2021-04",
-     "value": 7186
+     "value": 6937
     },
     {
      "month": "2021-05",
-     "value": 7360
+     "value": 7100
     },
     {
      "month": "2021-06",
-     "value": 7749
+     "value": 7475
     },
     {
      "month": "2021-07",
-     "value": 7783
-    },
-    {
-     "month": "2021-08",
-     "value": 7720
-    },
-    {
-     "month": "2021-09",
-     "value": 7424
-    },
-    {
-     "month": "2021-10",
-     "value": 7744
-    },
-    {
-     "month": "2021-11",
-     "value": 8786
-    },
-    {
-     "month": "2021-12",
-     "value": 10268
-    },
-    {
-     "month": "2022-01",
-     "value": 6812
-    },
-    {
-     "month": "2022-02",
-     "value": 6556
-    },
-    {
-     "month": "2022-03",
-     "value": 7785
-    },
-    {
-     "month": "2022-04",
-     "value": 7360
-    },
-    {
-     "month": "2022-05",
-     "value": 7369
-    },
-    {
-     "month": "2022-06",
-     "value": 7271
-    },
-    {
-     "month": "2022-07",
-     "value": 7413
-    },
-    {
-     "month": "2022-08",
-     "value": 7725
-    },
-    {
-     "month": "2022-09",
-     "value": 7498
-    },
-    {
-     "month": "2022-10",
-     "value": 7242
-    },
-    {
-     "month": "2022-11",
-     "value": 8326
-    },
-    {
-     "month": "2022-12",
-     "value": 9694
-    },
-    {
-     "month": "2023-01",
-     "value": 7396
-    },
-    {
-     "month": "2023-02",
-     "value": 6732
-    },
-    {
-     "month": "2023-03",
-     "value": 7368
-    },
-    {
-     "month": "2023-04",
-     "value": 6569
-    },
-    {
-     "month": "2023-05",
-     "value": 7145
-    },
-    {
-     "month": "2023-06",
-     "value": 7222
-    },
-    {
-     "month": "2023-07",
-     "value": 7072
-    },
-    {
-     "month": "2023-08",
-     "value": 7541
-    },
-    {
-     "month": "2023-09",
-     "value": 7393
-    },
-    {
-     "month": "2023-10",
-     "value": 7301
-    },
-    {
-     "month": "2023-11",
-     "value": 8625
-    },
-    {
-     "month": "2023-12",
-     "value": 9826
-    },
-    {
-     "month": "2024-01",
-     "value": 7267
-    },
-    {
-     "month": "2024-02",
-     "value": 7132
-    },
-    {
-     "month": "2024-03",
-     "value": 7075
-    },
-    {
-     "month": "2024-04",
-     "value": 6847
-    },
-    {
-     "month": "2024-05",
      "value": 7504
     },
     {
+     "month": "2021-08",
+     "value": 7442
+    },
+    {
+     "month": "2021-09",
+     "value": 7156
+    },
+    {
+     "month": "2021-10",
+     "value": 7460
+    },
+    {
+     "month": "2021-11",
+     "value": 8458
+    },
+    {
+     "month": "2021-12",
+     "value": 9873
+    },
+    {
+     "month": "2022-01",
+     "value": 6555
+    },
+    {
+     "month": "2022-02",
+     "value": 6309
+    },
+    {
+     "month": "2022-03",
+     "value": 7487
+    },
+    {
+     "month": "2022-04",
+     "value": 7073
+    },
+    {
+     "month": "2022-05",
+     "value": 7078
+    },
+    {
+     "month": "2022-06",
+     "value": 6971
+    },
+    {
+     "month": "2022-07",
+     "value": 7088
+    },
+    {
+     "month": "2022-08",
+     "value": 7377
+    },
+    {
+     "month": "2022-09",
+     "value": 7143
+    },
+    {
+     "month": "2022-10",
+     "value": 6887
+    },
+    {
+     "month": "2022-11",
+     "value": 7899
+    },
+    {
+     "month": "2022-12",
+     "value": 9168
+    },
+    {
+     "month": "2023-01",
+     "value": 6973
+    },
+    {
+     "month": "2023-02",
+     "value": 6330
+    },
+    {
+     "month": "2023-03",
+     "value": 6920
+    },
+    {
+     "month": "2023-04",
+     "value": 6157
+    },
+    {
+     "month": "2023-05",
+     "value": 6686
+    },
+    {
+     "month": "2023-06",
+     "value": 6751
+    },
+    {
+     "month": "2023-07",
+     "value": 6599
+    },
+    {
+     "month": "2023-08",
+     "value": 7003
+    },
+    {
+     "month": "2023-09",
+     "value": 6858
+    },
+    {
+     "month": "2023-10",
+     "value": 6772
+    },
+    {
+     "month": "2023-11",
+     "value": 7986
+    },
+    {
+     "month": "2023-12",
+     "value": 9087
+    },
+    {
+     "month": "2024-01",
+     "value": 6727
+    },
+    {
+     "month": "2024-02",
+     "value": 6606
+    },
+    {
+     "month": "2024-03",
+     "value": 6557
+    },
+    {
+     "month": "2024-04",
+     "value": 6345
+    },
+    {
+     "month": "2024-05",
+     "value": 6951
+    },
+    {
      "month": "2024-06",
-     "value": 7147
+     "value": 6625
     },
     {
      "month": "2024-07",
-     "value": 7490
+     "value": 6943
     },
     {
      "month": "2024-08",
-     "value": 7512
+     "value": 6960
     },
     {
      "month": "2024-09",
-     "value": 6883
+     "value": 6379
     },
     {
      "month": "2024-10",
-     "value": 7224
+     "value": 6627
     },
     {
      "month": "2024-11",
-     "value": 8772
+     "value": 8047
     },
     {
      "month": "2024-12",
-     "value": 10330
+     "value": 9516
     },
     {
      "month": "2025-01",
-     "value": 7050
+     "value": 6549
     },
     {
      "month": "2025-02",
-     "value": 6630
+     "value": 6146
     },
     {
      "month": "2025-03",
-     "value": 7199
+     "value": 6698
     },
     {
      "month": "2025-04",
-     "value": 6820
+     "value": 6371
     },
     {
      "month": "2025-05",
-     "value": 7437
+     "value": 6964
     },
     {
      "month": "2025-06",
-     "value": 7147
+     "value": 6724
     },
     {
      "month": "2025-07",
-     "value": 7647
+     "value": 7212
     },
     {
      "month": "2025-08",
-     "value": 7626
+     "value": 7158
     },
     {
      "month": "2025-09",
-     "value": 7413
+     "value": 6942
     },
     {
      "month": "2025-10",
-     "value": 7493
+     "value": 7005
     },
     {
      "month": "2025-11",
-     "value": 8894
+     "value": 8283
     },
     {
      "month": "2025-12",
-     "value": 10689
+     "value": 9916
     },
     {
      "month": "2026-01",
-     "value": 7362
+     "value": 6850
     },
     {
      "month": "2026-02",
-     "value": 6975
+     "value": 6507
     },
     {
      "month": "2026-03",
-     "value": 7682
+     "value": 7177
     },
     {
      "month": "2026-04",
-     "value": 7429
+     "value": 6942
     },
     {
      "month": "2026-05",
-     "value": 7896
+     "value": 7372
     },
     {
      "month": "2026-06",
-     "value": 7771
+     "value": 7273
     },
     {
      "month": "2026-07",
-     "value": 8082
+     "value": 7570
+    },
+    {
+     "month": "2026-08",
+     "value": 7757
+    },
+    {
+     "month": "2026-09",
+     "value": 7519
     }
    ]
   },
@@ -497,14 +497,6 @@
    "publisher": "U.S. Census Bureau, Manufacturers' Shipments, Inventories, and Orders (M3), via FRED",
    "source": "https://fred.stlouisfed.org/series/U34ANO",
    "points": [
-    {
-     "month": "2016-09",
-     "value": 1094
-    },
-    {
-     "month": "2016-10",
-     "value": 1007
-    },
     {
      "month": "2016-11",
      "value": 835
@@ -976,6 +968,14 @@
     {
      "month": "2026-08",
      "value": 2022
+    },
+    {
+     "month": "2026-09",
+     "value": 1884
+    },
+    {
+     "month": "2026-10",
+     "value": 1858
     }
    ]
   }

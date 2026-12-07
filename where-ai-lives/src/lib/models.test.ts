@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { PRICES, REGIONS, SITES, STATE_REGION, mwAt, planned } from "./data";
+import { PRICES, REGIONS, SITES, STATE_REGION, RETRIEVED, mwAt, planned } from "./data";
 import { dea, frontier, scoreOne } from "./dea";
 import { byState, deaUnits, siteScores, stateRows, totalMw } from "./metrics";
 import { DEFAULT_SCENARIO, readScenario, scenarioQuery } from "./scenario";
@@ -51,8 +51,8 @@ describe("DEA, by hand", () => {
 });
 
 describe("Data", () => {
-  it("has the 77 US sites in Epoch's table, each with a state, map point and timeline", () => {
-    expect(SITES).toHaveLength(77);
+  it("has the 79 US sites in Epoch's table, each with a state, map point and timeline", () => {
+    expect(SITES).toHaveLength(79);
     for (const s of SITES) {
       expect(s.state).toMatch(/^[A-Z]{2}$/);
       expect(s.x).toBeGreaterThan(0);
@@ -64,14 +64,14 @@ describe("Data", () => {
   });
 
   it("current IT power matches Epoch's column total, and H100s and cost are carried over", () => {
-    expect(SITES.reduce((a, s) => a + s.itMw, 0)).toBeCloseTo(11851.3, 0);
-    expect(SITES.reduce((a, s) => a + s.h100, 0)).toBe(12622040);
+    expect(SITES.reduce((a, s) => a + s.itMw, 0)).toBeCloseTo(13395.3, 0);
+    expect(SITES.reduce((a, s) => a + s.h100, 0)).toBe(14753196);
   });
 
   it("timelines step up to their planned power, and facility power is at least IT power today", () => {
     for (const s of SITES) {
-      expect(planned(s).mw).toBeGreaterThanOrEqual(mwAt(s, "2026-10-07"));
-      if (s.itMw > 0) expect(mwAt(s, "2026-10-07")).toBeGreaterThanOrEqual(s.itMw - 1);
+      expect(planned(s).mw).toBeGreaterThanOrEqual(mwAt(s, RETRIEVED));
+      if (s.itMw > 0) expect(mwAt(s, RETRIEVED)).toBeGreaterThanOrEqual(s.itMw - 1);
     }
   });
 
@@ -84,8 +84,8 @@ describe("Data", () => {
     }
   });
 
-  it("Texas's industrial price matches EIA's table (6.72¢ year to date) and ERCOT is its region", () => {
-    expect(PRICES.states.TX!.industrial).toBe(6.72);
+  it("Texas's industrial price matches EIA's table (6.79¢ year to date) and ERCOT is its region", () => {
+    expect(PRICES.states.TX!.industrial).toBe(6.79);
     expect(STATE_REGION.TX!.region).toBe("ERCOT");
   });
 });

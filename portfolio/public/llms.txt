@@ -30,7 +30,7 @@ Eight working decision tools, each ending in a recommendation ("the call"): what
 - Keel (https://keel-one-rho.vercel.app): the operating rhythm for a fictional AI company: driver-based annual plan and OKRs, a monthly business review with a variance bridge, and funding decisions.
 - Tender (https://tender-six-iota.vercel.app): sourcing data center power and cooling equipment: spend analysis, should-cost from public price indexes, bids on total cost of ownership, and negotiation targets.
 - Buildout (https://buildout-three.vercel.app): Big Tech's AI capital spending quarter by quarter from SEC filings, whether it is paying off, and which suppliers receive the money.
-- Where AI Lives (https://where-ai-lives.vercel.app): maps 77 US AI data centers against power prices and grid-connection waits, and scores states for the next site with Data Envelopment Analysis.
+- Where AI Lives (https://where-ai-lives.vercel.app): maps 79 US AI data centers against power prices and grid-connection waits, and scores states for the next site with Data Envelopment Analysis.
 - Signal (https://signal-zeta-five.vercel.app): digital access on World Bank data: who is offline, what would make being online affordable, what connecting everyone costs, and who should pay.
 
 Plus a leadership simulator and a consumer app:

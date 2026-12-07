@@ -210,7 +210,7 @@ function BuildoutProject() {
 function WhereAILivesProject() {
   return (
     <div className="project-art project-art--where-ai-lives" aria-hidden="true">
-      <span className="card-art-label">77 US DATA CENTERS</span>
+      <span className="card-art-label">79 US DATA CENTERS</span>
       <div className="data-center-campus">
         {[0, 1, 2].map((hall) => (
           <div className={`data-hall data-hall--${hall + 1}`} key={hall}>
@@ -622,7 +622,7 @@ function SitePage({ view, slug }: { view: "home" | "blog" | "essay"; slug?: stri
                 </a>
               </h3>
               <p>
-                Maps 77 US AI data centers, power prices, and grid queues to
+                Maps 79 US AI data centers, power prices, and grid queues to
                 score the next location.
               </p>
               <TagPills id="where-ai-lives" />

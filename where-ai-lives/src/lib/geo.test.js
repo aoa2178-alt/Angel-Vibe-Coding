@@ -18,7 +18,7 @@ describe("Map points", () => {
 
   it("reports how each site was placed", () => {
     const how = sitesJson.sites.reduce((m, s) => ({ ...m, [s.located]: (m[s.located] ?? 0) + 1 }), {});
-    expect(how.address + how.zip + how.town).toBe(77);
+    expect(how.address + how.zip + how.town).toBe(79);
     expect(how.address).toBeGreaterThan(25);
   });
 });

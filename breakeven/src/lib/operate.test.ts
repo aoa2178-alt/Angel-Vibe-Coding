@@ -80,8 +80,8 @@ describe("own the base, rent the peaks", () => {
 
 describe("when to retire owned GPUs", () => {
   it("measures the H100 rental decline from the price tracker", () => {
-    // $8.00 in July 2023 to $2.82 in October 2026: about −27% a year
-    expect(rentalDecline()).toBeGreaterThan(0.25);
+    // $8.00 in July 2023 to the latest tracked reading ($3.19 in December 2026): about −23% a year
+    expect(rentalDecline()).toBeGreaterThan(0.2);
     expect(rentalDecline()).toBeLessThan(0.3);
   });
 

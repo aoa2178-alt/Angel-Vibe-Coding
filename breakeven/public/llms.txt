@@ -3,7 +3,7 @@
 > AI infrastructure cost, at your volume. Breakeven helps a company decide whether AI pays off for a piece of work, and whether to run it on a pay-per-token API, rented cloud GPUs, or GPUs it owns. All math runs in the browser from tested formulas and dated, sourced public prices. Built by Angel Ade-Oduntan (Columbia Business School, B8160 Vibe Coding capstone).
 
 Live: https://breakeven-silk.vercel.app
-Contact: aoa2178@columbia.edu
+Contact: angel_ade-oduntan@berkeley.edu
 Code: https://github.com/aoa2178-alt/Angel-Vibe-Coding (folder breakeven/)
 
 ## Pages (the path)

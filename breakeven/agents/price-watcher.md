@@ -39,7 +39,7 @@ A weekly agent that keeps Breakeven's price history current. It **proposes** new
 6. **Validate:** in `C:/Users/tokia/breakeven-prices/breakeven`, run `npm install` if `node_modules` is missing, then `npm test`. If tests fail, fix only the points you added. If they still fail, stop and report the failure without pushing.
 7. **Commit and push** (only after tests pass, and after checking `git status` shows `breakeven/src/data/prices.json` as the only change):
    ```
-   git -c user.name="Angel Ade-Oduntan" -c user.email="AAdeoduntan27@exch.gsb.columbia.edu" commit -am "Prices: <one-line summary>" -m "Co-Authored-By: Claude <noreply@anthropic.com>"
+   git -c user.name="Angel Ade-Oduntan" -c user.email="326720785+aoa2178-alt@users.noreply.github.com" commit -am "Prices: <one-line summary>" -m "Co-Authored-By: Claude <noreply@anthropic.com>"
    git push -u origin prices/YYYY-MM-DD
    ```
 8. **Report** in plain English:

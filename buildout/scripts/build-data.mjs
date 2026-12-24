@@ -5,7 +5,7 @@
 import { writeFileSync } from "node:fs";
 import { deriveQuarters } from "../src/lib/quarters.js";
 
-const UA = "Angel Ade-Oduntan class portfolio aoa2178@columbia.edu";
+const UA = "Angel Ade-Oduntan class portfolio angel_ade-oduntan@berkeley.edu";
 const COMPANIES = [
   { ticker: "MSFT", cik: "0000789019", role: "spender", short: "Microsoft" },
   { ticker: "GOOGL", cik: "0001652044", role: "spender", short: "Alphabet" },

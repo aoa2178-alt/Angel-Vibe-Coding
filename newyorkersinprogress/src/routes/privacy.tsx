@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 
-const CONTACT_EMAIL = "aoa2178@columbia.edu";
+const CONTACT_EMAIL = "angel_ade-oduntan@berkeley.edu";
 
 export const Route = createFileRoute("/privacy")({
   head: () => ({ meta: [

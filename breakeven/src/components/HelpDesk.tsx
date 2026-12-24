@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { AskError, DAILY_LIMIT, MAX_QUESTION, askClaude, scenarioSummary, type Turn } from "@/lib/ask";
 import { FAQ_GROUPS } from "@/lib/faq";
 
-export const CONTACT_EMAIL = "aoa2178@columbia.edu";
+export const CONTACT_EMAIL = "angel_ade-oduntan@berkeley.edu";
 
 const ALL = FAQ_GROUPS.flatMap((g) => g.items);
 /** Shown before anyone asks: the questions people ask most at a demo. */
